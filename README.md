@@ -1,24 +1,19 @@
 # Philip Bankier
 
-I’m a co-founder of [Kairox AI](https://kairoxai.live/), building [ActRun](https://actrun.ai/). I’m interested in what it takes for AI agents to follow a task through to completion.
+I’m trying to automate my way out of having to pick one thing to work on.
 
-My background spans software development, DevOps, analysis and developer relations. I tinker daily, especially with the context and tools agents need to do useful work.
+I’ve worked on everything from stock market data to the economics of online games. Recently I got curious about [turning a single photo into a 3D avatar](https://github.com/philipbankier/portable-avatar). There’s now a whole write-up on [how the reflection in your eyes moves](https://github.com/philipbankier/portable-avatar/blob/main/EYES-AUDIT.md) when you glance sideways.
 
-## Selected public work
+I co-founded [Kairox AI](https://kairoxai.live/), where we’re building [ActRun](https://actrun.ai/). I want to see how many good ideas a small team can take seriously at once.
 
-| Project | What it does |
-| ------- | ------------ |
-| [Cross-Agent Memory](https://github.com/philipbankier/cross-agent-memory-public) | Search across AI-assistant histories and trace answers back to the original messages. Self-hosted, early-stage software. |
-| [TasteKit](https://github.com/philipbankier/tastekit) | Capture how you want agents to work, then export those preferences as portable instructions. Currently pre-1.0. |
-| [Awesome Agent Skills](https://github.com/philipbankier/awesome-agent-skills) | A directory of skills, tools and plugins across AI-agent ecosystems. |
-| [technical-visualizer](https://github.com/philipbankier/technical-visualizer) | Turn technical sources into visual drafts with inspectable source context. |
+Say we ship a tool. Almost everyone who tries it disappears. The few people who come back every day are all using it for something we never intended.
 
-I also work on [PromptCache](https://promptcache.live/), a directory for discovering and sharing AI prompts.
+That’s where I want to go with product factories. Could a team of agents spot that pattern, find more people like them and see if they stick around too? The biggest change those agents recommend might be who we’re building for.
 
-## Writing and research
+I’d like to build an autonomous organization where the products that work fund the next round of experiments. It would have to decide where our time and money go next, which means it would occasionally have to talk me out of my favorite idea.
 
-I write [The Living Edge](https://thelivingedge.substack.com/), my newsletter on multimodal AI. My [website](https://philipbankier.com/) collects more projects and research notes.
+I still want to spend a week getting the eyes right. I just don’t want everything else waiting on me.
 
-## Let’s compare notes
+In 2017 my [AI reading list](https://github.com/philipbankier/Personal-Site-Prod/blob/d006d41ad8497985e8490caa6be3b488c2094c1a/views/otherStuff/articles.pug#L20-L27) had one link. These days I write [The Living Edge](https://thelivingedge.substack.com/), where I cover multimodal AI every week and give the occasional tangent an article of its own.
 
-If something here connects with what you’re working on, [send me a note](mailto:philip@kairoxai.live). I’m happy to compare approaches or talk through a problem you’re still figuring out.
+[More of my work](https://philipbankier.com/) · [Send me a good rabbit hole](mailto:philip@kairoxai.live)
